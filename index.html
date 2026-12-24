@@ -11,17 +11,36 @@
     <main>
       <section>
         <h2>Карта</h2>
-        <iframe title="Карта района" src="./embedded/map.html"></iframe>
+        <iframe title="Интерактивная карта района" src="./embedded/map.html"></iframe>
       </section>
+
       <section>
         <h2>Видео</h2>
         <video controls poster="./media/poster.svg">
-          <!-- TODO: source -->
+          <source src="./media/video.mp4" type="video/mp4" />
+          <source src="./media/video.webm" type="video/webm" />
+          Ваш браузер не поддерживает встроенное видео.
         </video>
       </section>
+
       <section>
         <h2>Аудио</h2>
-        <audio controls><!-- TODO: source --></audio>
+        <audio controls>
+          <source src="./media/audio.mp3" type="audio/mpeg" />
+          <source src="./media/audio.ogg" type="audio/ogg" />
+          Ваш браузер не поддерживает встроенное аудио.
+        </audio>
+      </section>
+
+      <!-- Дополнительное задание: второй iframe с подписью -->
+      <section>
+        <h2>Справка (дополнительный фрейм)</h2>
+        <figure class="embed-box">
+          <iframe title="Справка о медиатеке города" src="./embedded/about.html"></iframe>
+          <figcaption>
+            <strong>Подпись:</strong>  Вторая встроенная страница: Справка о медиатеке Путин
+          </figcaption>
+        </figure>
       </section>
     </main>
   </body>
